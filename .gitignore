@@ -1,0 +1,15 @@
+# Veri dosyası depoya eklenmez (Kaggle'dan indirilir)
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editör ve sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
