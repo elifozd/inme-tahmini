@@ -4,6 +4,8 @@
 
 Yaş, hipertansiyon, kalp hastalığı, kan şekeri gibi klinik ve demografik bilgilerden bir kişinin inme geçirip geçirmediğini tahmin eden bir makine öğrenmesi projesi.
 
+**Canlı demo:** https://inme-tahmini-elif.streamlit.app
+
 ## Problem
 
 Veri setinde inme geçirenler sadece **%4,9**. Bu yüzden her şeye "inme yok" diyen bir model bile **%95 doğruluk** alır, ama hiçbir hastayı yakalamaz. Bu projede amaç yüksek doğruluk değil, **inme geçirenleri olabildiğince kaçırmayan** ve kararlarının gerekçesi açıklanabilen bir tarama modeli kurmak.
